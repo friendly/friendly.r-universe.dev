@@ -20,7 +20,8 @@ package <- c("heplots",
     "gellipsoid",
     "colorize",
     "ggCheysson",
-    "CASIdata"
+    "CASIdata",
+    "ggmosaic2"
              )
 url <- glue::glue("{base}{package}")
 

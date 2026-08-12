@@ -72,6 +72,10 @@
     "url": "https://github.com/friendly/CASIdata"
   },
   {
+    "package": "ggmosaic2",
+    "url": "https://github.com/friendly/ggmosaic2"
+  },
+  {
     "package": "Lahman",
     "url": "https://github.com/cdalzell/Lahman"
   }
