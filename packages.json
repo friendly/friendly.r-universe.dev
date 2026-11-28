@@ -78,5 +78,9 @@
   {
     "package": "Lahman",
     "url": "https://github.com/cdalzell/Lahman"
+  },
+  {
+    "package": "ggsprings",
+    "url": "https://github.com/friendly/ggsprings"
   }
 ]
