@@ -13,7 +13,6 @@ package <- c("heplots",
     "vcdExtra",
     "nestedLogit",
     "ggbiplot",
-    "HistData",
     "Guerry",
     "WordPools",
     "twoway",
@@ -30,6 +29,10 @@ df <- data.frame(package, url) |> print()
 # add Lahman
 df <- rbind(df,
             c("Lahman", "https://github.com/cdalzell/Lahman"))
+
+# added later, after Lahman (keeps the order in packages.json)
+later <- c("ggsprings", "milestoneR")
+df <- rbind(df, data.frame(package = later, url = glue::glue("{base}{later}")))
 
 
 jsonlite::write_json(df, 'packages.json', pretty = TRUE)

@@ -40,10 +40,6 @@
     "url": "https://github.com/friendly/ggbiplot"
   },
   {
-    "package": "HistData",
-    "url": "https://github.com/friendly/HistData"
-  },
-  {
     "package": "Guerry",
     "url": "https://github.com/friendly/Guerry"
   },
@@ -82,5 +78,9 @@
   {
     "package": "ggsprings",
     "url": "https://github.com/friendly/ggsprings"
+  },
+  {
+    "package": "milestoneR",
+    "url": "https://github.com/friendly/milestoneR"
   }
 ]
